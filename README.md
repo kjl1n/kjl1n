@@ -17,7 +17,7 @@
 </p>
 
 <p align="center">
-  🌍 Languages: English • French • Mandarin Chinese
+  🌍 Languages : English • French • Mandarin Chinese
 </p>
 
 <p align="center">
