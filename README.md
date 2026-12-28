@@ -24,7 +24,3 @@
   ❤️ Basketball - Drake - Movies
 </p>
 
-<p align="center">
-  📌 Featured Projects : 
-      - PlayMaker
-</p>
