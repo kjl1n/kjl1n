@@ -9,11 +9,11 @@
 <p align="center">   💻 Exploring iOS Development, Swift, and Software Engineering </p>
 
 <p align="center">
-  🏀 Currently: Building a Basketball Plays App
+  🏀 Currently : Building a Basketball Plays App
 </p>
 
 <p align="center">
-  🚀 Goals:  Creating useful Applications and Solving Real-World Problems
+  🚀 Goals :  Creating useful Applications and Solving Real-World Problems
 </p>
 
 <p align="center">
