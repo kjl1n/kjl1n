@@ -9,23 +9,17 @@
 <p align="center">   💻 Exploring iOS Development, Swift, and Software Engineering </p>
 
 <p align="center">
-  🏀 Building a Basketball Plays App
+  🏀 Currently: Building a Basketball Plays App
 </p>
 
 <p align="center">
-  🚀 Interested in creating useful applications and solving real-world problems
+  🚀 Goals:  Creating useful Applications and Solving Real-World Problems
 </p>
 
 <p align="center">
-  🌍 English • French • Mandarin Chinese
-</p>
-
-<h2 align="center">A little about me</h2>
-
-<p align="center">
-  Currently learning, building projects, and exploring new ideas.
+  🌍 Languages: English • French • Mandarin Chinese
 </p>
 
 <p align="center">
-  Always looking for something new to create.
+  ❤️ Basketball - Drake - Movies
 </p>
