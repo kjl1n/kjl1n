@@ -4,7 +4,7 @@
 
 <h1 align="center">Hello - Bonjour - 你好!</h1>
 
-<p align="center">   I'm a student interested in Computer Science, software development, and technology. </p>
+<p align="center">   I'm a student interested in Computer Science, Software Development, and Technology. </p>
 
 <p align="center">   💻 Exploring iOS Development, Swift, and Software Engineering </p>
 
