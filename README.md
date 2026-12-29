@@ -9,7 +9,7 @@
 <p align="center">   💻 Exploring iOS Development, Swift, and Software Engineering </p>
 
 <p align="center">
-  🏀 Currently : Building a Basketball Plays App
+  📌 Goals: Building a Basketball Plays App
 </p>
 
 <p align="center">
