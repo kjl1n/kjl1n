@@ -9,7 +9,7 @@
 <p align="center">   💻 Exploring iOS Development, Swift, and Software Engineering </p>
 
 <p align="center">
-  📌 Goals : Building a Basketball Plays App
+  📌 Goals : Developing an AI-powered Basketball Training & Performance App
 </p>
 
 <p align="center">
